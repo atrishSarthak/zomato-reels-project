@@ -1,0 +1,12 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/auth/foodpartner/login
+method: POST
+body:
+  type: json
+  content: |-
+    {
+        "email":"test-food-partner@test.com",
+        "password":"test"
+    }
+order: 2000
